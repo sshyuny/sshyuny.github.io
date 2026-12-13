@@ -2,7 +2,7 @@
 title: "아웃박스 동시 처리에서 출고 중복 막기 (2) — 경합을 막는 방법 비교"
 description: "같은 아웃박스 이벤트를 여러 릴레이가 동시에 처리할 때, 경합을 insert 전에 막는 방법과 insert 실패를 받아들이는 방법을 비교합니다."
 date: 2026-12-10 12:02:00 +0900
-categories: ["[개인 프로젝트] OMS + WMS", "개인 복기 노트"]
+categories: ["[개인 프로젝트] OMS + WMS", "99. 개인 복기 노트"]
 tags: [outbox, spring, transaction, concurrency, mysql, lock]
 mermaid: true
 ---

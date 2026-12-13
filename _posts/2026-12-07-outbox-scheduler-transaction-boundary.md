@@ -1,7 +1,7 @@
 ---
 title: "Spring 스케줄러, 어디에 @Transactional을 붙일까?"
 description: "스케줄러에서 작업 목록을 한 번에 조회하고, 각 작업을 독립적으로 커밋하는 방법을 정리합니다."
-categories: ["[개인 프로젝트] OMS + WMS"]
+categories: ["[개인 프로젝트] OMS + WMS", "2. 심화 노트"]
 tags: [outbox, spring, transaction]
 ---
 

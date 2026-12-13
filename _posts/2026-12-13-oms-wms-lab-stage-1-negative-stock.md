@@ -2,7 +2,7 @@
 title: "OMS + WMS Lab 과제 1 — 주문이 몰려도 재고가 음수가 되지 않게"
 description: "동시 주문에서 재고가 음수로 떨어지는 과제를 재현하고, 재고 차감 조건을 UPDATE 문 안으로 옮겨 해결한 과정을 정리합니다."
 date: 2026-12-13 11:00:00 +0900
-categories: ["[개인 프로젝트] OMS + WMS"]
+categories: ["[개인 프로젝트] OMS + WMS", "1. 과제별 기록"]
 tags: [oms, concurrency, mysql, jpa]
 ---
 

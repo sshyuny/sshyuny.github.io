@@ -2,7 +2,7 @@
 title: "OMS + WMS Lab 과제 3 — 출고 장애가 결제를 막지 않게"
 description: "결제 트랜잭션 안에서 출고를 만들던 구조를 아웃박스로 분리하고, 실패·중복·동시 실행에 대응한 과정을 요약합니다."
 date: 2026-12-13 11:02:00 +0900
-categories: ["[개인 프로젝트] OMS + WMS"]
+categories: ["[개인 프로젝트] OMS + WMS", "1. 과제별 기록"]
 tags: [oms, wms, outbox, transaction, concurrency]
 ---
 

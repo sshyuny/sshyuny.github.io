@@ -1,7 +1,7 @@
 ---
 title: "재시도는 무엇을 세는가 — 아웃박스에서 처리 실패와 프로세스 중단 구분하기"
 description: "출고 이벤트의 재시도 한도를 정하면서, DB에 기록된 처리 시도와 프로세스 중단으로 인한 재실행을 어떻게 다룰지 고민한 과정을 정리합니다."
-categories: ["[개인 프로젝트] OMS + WMS"]
+categories: ["[개인 프로젝트] OMS + WMS", "2. 심화 노트"]
 tags: [outbox, retry, kafka, sqs]
 ---
 

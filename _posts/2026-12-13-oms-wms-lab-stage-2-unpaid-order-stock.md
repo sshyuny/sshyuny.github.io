@@ -2,7 +2,7 @@
 title: "OMS + WMS Lab 과제 2 — 결제하지 않은 주문이 재고를 붙잡지 않게"
 description: "미결제 주문에 묶인 재고 때문에 신규 주문이 품절로 거절되는 과제를, 오래된 미결제 주문을 취소하고 재고를 복구해 해결한 과정을 정리합니다."
 date: 2026-12-13 11:01:00 +0900
-categories: ["[개인 프로젝트] OMS + WMS"]
+categories: ["[개인 프로젝트] OMS + WMS", "1. 과제별 기록"]
 tags: [oms, stock, concurrency, jpa]
 ---
 

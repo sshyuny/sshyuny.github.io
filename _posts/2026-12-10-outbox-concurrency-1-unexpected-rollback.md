@@ -2,7 +2,7 @@
 title: "아웃박스 동시 처리에서 출고 중복 막기 (1) — 예외를 잡았는데 왜 롤백될까"
 description: "여러 릴레이가 같은 아웃박스 이벤트를 동시에 처리할 때 발생한 UnexpectedRollbackException의 원인을 재현 테스트와 로그로 추적한 과정을 정리합니다."
 date: 2026-12-10 12:01:00 +0900
-categories: ["[개인 프로젝트] OMS + WMS", "개인 복기 노트"]
+categories: ["[개인 프로젝트] OMS + WMS", "99. 개인 복기 노트"]
 tags: [outbox, spring, transaction, concurrency, jpa]
 mermaid: true
 ---
