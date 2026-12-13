@@ -1,6 +1,7 @@
 ---
 title: "OMS + WMS Lab 과제 1 — 주문이 몰려도 재고가 음수가 되지 않게"
 description: "동시 주문에서 재고가 음수로 떨어지는 과제를 재현하고, 재고 차감 조건을 UPDATE 문 안으로 옮겨 해결한 과정을 정리합니다."
+date: 2026-12-13 12:00:00 +0900
 categories: ["[개인 프로젝트] OMS + WMS"]
 tags: [oms, concurrency, mysql, jpa]
 ---
@@ -17,8 +18,8 @@ OMS + WMS Lab 프로젝트에는 6가지 과제가 숨겨져 있다. 각 과제�
 
 - [프로젝트 소개]({% post_url 2026-11-10-oms-wms-lab-introduction %})
 - **과제 1: 주문이 몰려도 재고가 음수가 되지 않게 (현재 글)**
-- [과제 2: 결제하지 않은 주문이 재고를 붙잡지 않게]({% post_url 2026-12-11-oms-wms-lab-stage-2-unpaid-order-stock %})
-- [과제 3: 출고 장애가 결제를 막지 않게]({% post_url 2026-12-11-oms-wms-lab-stage-3-outbox %})
+- [과제 2: 결제하지 않은 주문이 재고를 붙잡지 않게]({% post_url 2026-12-13-oms-wms-lab-stage-2-unpaid-order-stock %})
+- [과제 3: 출고 장애가 결제를 막지 않게]({% post_url 2026-12-13-oms-wms-lab-stage-3-outbox %})
 
 ## 1. 요약
 
@@ -72,4 +73,4 @@ update stock
 
 ## 다음 과제
 
-[과제 2]({% post_url 2026-12-11-oms-wms-lab-stage-2-unpaid-order-stock %})에서는 같은 조건부 UPDATE 방식을 주문 취소에도 적용한다.
+[과제 2]({% post_url 2026-12-13-oms-wms-lab-stage-2-unpaid-order-stock %})에서는 같은 조건부 UPDATE 방식을 주문 취소에도 적용한다.

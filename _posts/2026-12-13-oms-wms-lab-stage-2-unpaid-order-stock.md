@@ -1,6 +1,7 @@
 ---
 title: "OMS + WMS Lab 과제 2 — 결제하지 않은 주문이 재고를 붙잡지 않게"
 description: "미결제 주문에 묶인 재고 때문에 신규 주문이 품절로 거절되는 과제를, 오래된 미결제 주문을 취소하고 재고를 복구해 해결한 과정을 정리합니다."
+date: 2026-12-13 12:01:00 +0900
 categories: ["[개인 프로젝트] OMS + WMS"]
 tags: [oms, stock, concurrency, jpa]
 ---
@@ -16,9 +17,9 @@ OMS + WMS Lab 프로젝트에는 6가지 과제가 숨겨져 있다. 각 과제�
 **OMS + WMS Lab 과제별 기록**
 
 - [프로젝트 소개]({% post_url 2026-11-10-oms-wms-lab-introduction %})
-- [과제 1: 주문이 몰려도 재고가 음수가 되지 않게]({% post_url 2026-12-11-oms-wms-lab-stage-1-negative-stock %})
+- [과제 1: 주문이 몰려도 재고가 음수가 되지 않게]({% post_url 2026-12-13-oms-wms-lab-stage-1-negative-stock %})
 - **과제 2: 결제하지 않은 주문이 재고를 붙잡지 않게 (현재 글)**
-- [과제 3: 출고 장애가 결제를 막지 않게]({% post_url 2026-12-11-oms-wms-lab-stage-3-outbox %})
+- [과제 3: 출고 장애가 결제를 막지 않게]({% post_url 2026-12-13-oms-wms-lab-stage-3-outbox %})
 
 ## 1. 요약
 
@@ -60,4 +61,4 @@ OMS + WMS Lab 프로젝트에는 6가지 과제가 숨겨져 있다. 각 과제�
 
 ## 다음 과제
 
-[과제 3]({% post_url 2026-12-11-oms-wms-lab-stage-3-outbox %})에서는 출고 장애가 결제를 막는 문제를 다룬다.
+[과제 3]({% post_url 2026-12-13-oms-wms-lab-stage-3-outbox %})에서는 출고 장애가 결제를 막는 문제를 다룬다.

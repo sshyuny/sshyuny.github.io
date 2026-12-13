@@ -1,6 +1,7 @@
 ---
 title: "OMS + WMS Lab 과제 3 — 출고 장애가 결제를 막지 않게"
 description: "결제 트랜잭션 안에서 출고를 만들던 구조를 아웃박스로 분리하고, 실패·중복·동시 실행에 대응한 과정을 요약합니다."
+date: 2026-12-13 12:02:00 +0900
 categories: ["[개인 프로젝트] OMS + WMS"]
 tags: [oms, wms, outbox, transaction, concurrency]
 ---
@@ -16,8 +17,8 @@ OMS + WMS Lab 프로젝트에는 6가지 과제가 숨겨져 있다. 각 과제�
 **OMS + WMS Lab 과제별 기록**
 
 - [프로젝트 소개]({% post_url 2026-11-10-oms-wms-lab-introduction %})
-- [과제 1: 주문이 몰려도 재고가 음수가 되지 않게]({% post_url 2026-12-11-oms-wms-lab-stage-1-negative-stock %})
-- [과제 2: 결제하지 않은 주문이 재고를 붙잡지 않게]({% post_url 2026-12-11-oms-wms-lab-stage-2-unpaid-order-stock %})
+- [과제 1: 주문이 몰려도 재고가 음수가 되지 않게]({% post_url 2026-12-13-oms-wms-lab-stage-1-negative-stock %})
+- [과제 2: 결제하지 않은 주문이 재고를 붙잡지 않게]({% post_url 2026-12-13-oms-wms-lab-stage-2-unpaid-order-stock %})
 - **과제 3: 출고 장애가 결제를 막지 않게 (현재 글)**
 
 ## 1. 요약
