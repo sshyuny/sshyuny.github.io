@@ -3,7 +3,6 @@ title: "부분취소와 반품의 처리 흐름을 설계한 과정 (3) — 상�
 description: "물류센터의 상품 확인이 중간에 끼어 있는 반품을 단계로 나누고, 회수 배송비로 복잡해진 환불 계산을 코드에서 풀어낸 과정을 다룹니다."
 categories: [개발 경험, 주문과 환불]
 tags: [order, refund, return, data-consistency]
-published: false
 ---
 
 ## 시리즈 목차

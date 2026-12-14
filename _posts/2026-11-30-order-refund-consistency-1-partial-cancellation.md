@@ -12,6 +12,7 @@ tags: [order, refund, refactoring, testing]
 - [0편: 개발 배경과 단계별 접근]({% post_url 2026-11-30-order-refund-consistency-0-overview %})
 - **1편: 주문 변경과 PG 환불을 연결하기 (현재 글)**
 - [2편: 계좌이체 환불로 부분취소 확장하기]({% post_url 2026-12-02-order-refund-consistency-2-bank-transfer %})
+- [3편: 상품 확인 단계가 있는 반품 처리하기]({% post_url 2026-12-14-order-refund-consistency-3-returns %})
 
 ## 이 글의 방향
 

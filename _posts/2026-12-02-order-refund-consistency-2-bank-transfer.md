@@ -12,6 +12,7 @@ tags: [order, refund, bank-transfer, testing]
 - [0편 · 개발 배경과 단계별 접근]({% post_url 2026-11-30-order-refund-consistency-0-overview %})
 - [1편 · 주문 변경과 PG 환불을 연결하기]({% post_url 2026-11-30-order-refund-consistency-1-partial-cancellation %})
 - **2편 · 계좌이체 환불로 부분취소 확장하기 (현재 글)**
+- [3편 · 상품 확인 단계가 있는 반품 처리하기]({% post_url 2026-12-14-order-refund-consistency-3-returns %})
 
 ## 1. 주문은 바뀌었는데 환불은 아직이라면
 

@@ -12,6 +12,7 @@ tags: [order, refund, data-consistency]
 - **0편: 개발 배경과 단계별 접근 (현재 글)**
 - [1편: 주문 변경과 PG 환불을 연결하기]({% post_url 2026-11-30-order-refund-consistency-1-partial-cancellation %})
 - [2편: 계좌이체 환불로 부분취소 확장하기]({% post_url 2026-12-02-order-refund-consistency-2-bank-transfer %})
+- [3편: 상품 확인 단계가 있는 반품 처리하기]({% post_url 2026-12-14-order-refund-consistency-3-returns %})
 
 ## 1. 배경: 금액의 반환과 상품 변경
 
