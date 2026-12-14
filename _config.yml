@@ -222,7 +222,7 @@ exclude:
   - tools
   - README.md
   - CLAUDE.md
-  - AGENT.md
+  - AGENTS.md
   - LICENSE
   - purgecss.js
   - "*.config.js"
