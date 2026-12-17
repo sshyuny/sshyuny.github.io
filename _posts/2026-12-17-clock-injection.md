@@ -1,7 +1,7 @@
 ---
 title: "LocalDateTime.now() 대신 Clock 주입하기"
 description: "아웃박스 이벤트 처리에서 현재 시각을 Clock으로 주입받도록 바꾸고, 테스트에서 시각을 고정해 검증한 과정을 정리합니다."
-date: 2026-12-17 18:00:00 +0900
+date: 2026-12-17 11:45:00 +0900
 categories: ["[개인 프로젝트] OMS + WMS", "99. 개인 복기 노트"]
 tags: [java, spring, test, clock]
 ---
